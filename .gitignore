@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pkl
+*.pyc
+.ipynb_checkpoints/
+outputs/
+*.tif
+*.geojson
