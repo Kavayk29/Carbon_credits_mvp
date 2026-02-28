@@ -3,7 +3,7 @@
 
 import ee
 from loguru import logger
-from gee_init import initialize_gee
+from src.gee_init import initialize_gee
 
 def mask_clouds_s2(image: ee.Image) -> ee.Image:
     """
@@ -137,7 +137,7 @@ def get_combined_features(s2_composite: ee.Image, s1_composite: ee.Image) -> ee.
 
 if __name__ == "__main__":
     # Quick test
-    from gee_init import get_sentinel2, get_sentinel1
+    from src.gee_init import get_sentinel2, get_sentinel1
 
     initialize_gee()
 
