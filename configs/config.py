@@ -38,8 +38,16 @@ CO2_FACTOR      = 3.67        # CO2e = Carbon x 3.67
 BUFFER_POOL     = 0.15        # 15% conservative buffer (Verra VCS)
 
 # ── SAMPLING ─────────────────────────────────────────────────────────────────
-SAMPLES_PER_ZONE = 5000       # Samples per global zone
-BLOCK_SIZE_KM    = 50         # Spatial block size for train/test split
+# Product 1 — Forest Cover (ESA WorldCover: 1.2M total / 6 zones)
+SAMPLES_PER_ZONE_FOREST        = 200000
+
+# Product 2 — Deforestation (Hansen Global Forest Change: 200K total / 6 zones)
+SAMPLES_PER_ZONE_DEFORESTATION = 33000
+
+# Product 3 — Carbon Stock (GEDI Level 4A: 500K total / 6 zones)
+SAMPLES_PER_ZONE_CARBON        = 83000
+
+BLOCK_SIZE_KM    = 50         # Spatial block size for train/test split (~0.5 degrees)
 TRAIN_RATIO      = 0.70
 VAL_RATIO        = 0.20
 TEST_RATIO       = 0.10
