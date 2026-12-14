@@ -1,0 +1,8 @@
+earthengine-api
+joblib
+loguru
+numpy
+pandas
+python-dotenv
+scikit-learn
+xgboost
